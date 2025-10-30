@@ -1,0 +1,32 @@
+[
+    {
+        "username": "User1",
+        "roles":
+        {
+            "User" : 1111
+        },
+        "password": "$2b$10$mIf7a5t/3jy1xJ1J7QeYCe38aRkpSdOFvBK8rtIEDZs8K0BmeCwey",
+        "refreshToken": ""
+    },
+
+        {
+        "username": "User2",
+        "roles":
+        {
+            "Admin": 3333,
+            "User" : 1111
+        },
+        "password": "$2b$10$mIf7a5t/3jy1xJ1J7QeYCe38aRkpSdOFvBK8rtIEDZs8K0BmeCwey",
+        "refreshToken": ""
+    },
+        {
+        "username": "User3",
+        "roles":
+        {
+            "Editor": 2222,
+            "User" : 1111
+        },
+        "password": "$2b$10$mIf7a5t/3jy1xJ1J7QeYCe38aRkpSdOFvBK8rtIEDZs8K0BmeCwey",
+        "refreshToken": ""
+    }
+]
